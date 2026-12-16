@@ -1,10 +1,10 @@
 # Zain Aslam
 
-Engineer working in APQP and new product introduction (NPI). I help engineering teams find problems while they are still cheap to fix.
+Engineer and writer on AI. I test how AI changes the way we build, decide and work, and I share what I find in public, failures included.
 
-I write **Find Out Early** and run the **AI Product Development Lab**, where I test how AI can support design reviews, DFMEA, PFMEA and other APQP work, using only public or fictional examples.
+I write **Find Out Early** and run the **AI Product Development Lab**. The first experiments come from where I have the deepest experience: design reviews, failure analysis and launch planning in manufacturing (APQP, DFMEA, PFMEA). The questions go much further, into how we research, write, invest and run a business with AI.
 
-**Website:** [zainaslam.com](https://zainaslam.com)
+**Website:** [zainaslam.com](https://zainaslam.com) | **About:** [zainaslam.com/about](https://zainaslam.com/about)
 
 ### From the Lab
 
